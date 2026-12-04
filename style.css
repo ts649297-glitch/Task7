@@ -94,8 +94,8 @@ span{
 }
 
 p{
-    font-size: 0.5rem;
-    color:azure;
+    font-size: 1.2rem;
+    color:black;
 }
 
 .hero button{
@@ -113,7 +113,47 @@ img{
 
 }
 
-@media(width < 768px){
+@media(width <= 768px){
+    .sec{
+        
+        width:100%;
+        align-items:center;
+    }
+    .hero{
+        
+        width:100%;
+        text-align:center;
+    }
+    .hero p{
+        font-size: 1.1rem;
+        color:black;
+    }
+    .head{
+        gap: 4px;
+        font-size: 0.5rem;
+        justify-content: space-between;
+        display: flex;
+    }
+    button{
+        margin:2px;
+        padding:4px;
+    }
+
+    ul{
+        margin:auto;
+        padding:2px;
+    }
+    ul li a{
+        margin:2px;
+        padding:2px;
+        font-size: 1.2rem;
+    }
+}
+
+@media(width <= 480px){
+    .head nav{
+        display:none;
+    }
     .sec{
         flex-direction:column;
         width:100%;
