@@ -113,20 +113,28 @@ img{
 
 }
 
-@media(width <= 768px){
+@media(width >= 768px) and (width <= 1024px){
+    
     .sec{
-        
+        margin-top:10px;
         width:100%;
         align-items:center;
+        gap:30px;
     }
     .hero{
-        
+        max-width:350px;
         width:100%;
         text-align:center;
+        
     }
     .hero p{
-        font-size: 1.1rem;
+        font-size: 1rem;
         color:black;
+        text-align:left;
+        
+    }
+    .hero h3{
+        font-size:1.5rem;
     }
     .head{
         gap: 4px;
@@ -138,6 +146,13 @@ img{
         margin:2px;
         padding:4px;
     }
+    img{
+    
+        margin-top: 10px;
+        max-width: 350px;
+        width:100%;
+        height:auto;
+    }
 
     ul{
         margin:auto;
@@ -146,11 +161,11 @@ img{
     ul li a{
         margin:2px;
         padding:2px;
-        font-size: 1.2rem;
+        font-size: 1rem;
     }
 }
 
-@media(width <= 480px){
+@media(width < 768px){
     .head nav{
         display:none;
     }
@@ -182,6 +197,6 @@ img{
     ul li a{
         margin:2px;
         padding:2px;
-        font-size: 1.2rem;
+        font-size: 1rem;
     }
 }
